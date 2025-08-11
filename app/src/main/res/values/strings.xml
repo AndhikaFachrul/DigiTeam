@@ -1,0 +1,30 @@
+<!--
+    Tanggal Pengerjaan : 9 Agustus  2025
+    NIM               : 10122379
+    Nama              : Andhika Fachrul Mubarrok
+    Kelas             : Pemrograman Android 4
+-->
+
+<resources>
+    <string name="app_name">10122379Latihan2</string>
+
+    <string name="digiteam">Digiteam</string>
+    <string name="moto">Digital Together Everyone Achieve More\nJabar Digital Service</string>
+    <string name="name">Dias Eko Fredianto, S.Kom, B.IT</string>
+    <string name="job">UI Designer</string>
+    <string name="working_hours_title">Jam Kerja Bulan Ini</string>
+    <string name="working_hours_1">Jam kerja kamu bulan ini: 130.53 Jam</string>
+    <string name="minimum_orking">Batas Minimum Jam Kerja 170 jam/bulan</string>
+    <string name="button_checkin">Checkin</string>
+    <string name="title_report">Laporan Kamu</string>
+    <string name="maret">Maret</string>
+    <string name="april">April</string>
+    <string name="button_create_report">Buat Laporan</string>
+    <string name="permission">Izin</string>
+    <string name="attendance">Kehadiran</string>
+    <string name="report">Laporan</string>
+    <string name="agenda">Agenda</string>
+    <string name="booking">Booking</string>
+    <string name="wiki">Wiki</string>
+
+</resources>
